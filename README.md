@@ -4,7 +4,9 @@
 
 I translate sustainability disclosure requirements and ESG data into controlled, traceable and assurance-ready reporting processes.
 
-My focus is not general CSR. I am building practical capability in the reporting infrastructure behind decision-useful and externally supportable disclosures:
+I specialise in the reporting infrastructure behind sustainability disclosures: KPI ownership, evidence traceability, validation controls, exception management, governance and formal sign-off.
+
+With a PhD background in sustainability disclosure and prior training in accounting and finance, I translate complex reporting requirements and corporate data into controlled, decision-useful and assurance-ready reporting outputs:
 
 - KPI ownership and reporting governance
 - Evidence packs and audit trails
@@ -43,18 +45,40 @@ IFRS S1/S2 · UK SRS · ESRS · GRI · SASB · GHG Protocol · Scope 3 · Double
 
 ## Research background
 
-My doctoral research examined sustainability and CSR disclosure across a large corporate-reporting corpus, using structured content analysis, Excel-based coding, Power BI visualisation and qualitative analysis.
+My doctoral research examined sustainability and CSR disclosure across approximately 500 corporate reports, using structured content analysis, Excel-based coding, Power BI visualisation and qualitative analysis.
 
-I am now translating that research capability into employer-relevant evidence of reporting controls, governance, auditability and evidence-ready KPI production.
+This work developed transferable capability in defining disclosure criteria, managing large reporting datasets, testing consistency, documenting methodology and converting unstructured disclosures into traceable analytical outputs.
 
-## Current focus
 
-Developing practical work samples for UK roles including:
+## What I bring to a reporting team
 
-- Sustainability Reporting Analyst
-- ESG Reporting Analyst
-- Sustainability Data Analyst
-- Group ESG Reporting Analyst
-- Sustainability Assurance and Reporting Support
+- Translate reporting requirements into defined KPIs, boundaries and control requirements
+- Structure evidence packs, ownership matrices and audit trails
+- Perform completeness, validity and period-on-period movement checks
+- Maintain exception logs and support issue resolution
+- Prepare reviewer-ready KPI packs and variance commentary
+- Support governance, challenge, approval and formal sign-off
+- Connect sustainability reporting with finance-style close disciplines
+
+## Target environment
+
+UK listed-company reporting teams, FTSE organisations, professional-services firms and specialist sustainability consultancies.
 
 📍 Oxford, United Kingdom
+
+## Connect
+
+- LinkedIn:[Marina Gao] www.linkedin.com/in/marina-gao-sustainability-reporting
+- Live portfolio: [Quarter-End Sustainability Reporting Dashboard](https://marinaesg.github.io/quarter-end-sustainability-close-pack/)
+
+
+
+
+
+
+
+
+
+
+- Research profile: [ORCID](<YOUR_ORCID_URL>)
+- Location: Oxford, United Kingdom
