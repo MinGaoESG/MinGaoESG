@@ -64,8 +64,6 @@ This work developed transferable capability in defining disclosure criteria, man
 
 UK listed-company reporting teams, FTSE organisations, professional-services firms and specialist sustainability consultancies.
 
-📍 Oxford, United Kingdom
-
 ## Connect
 
 - LinkedIn:[Marina Gao] www.linkedin.com/in/marina-gao-sustainability-reporting
