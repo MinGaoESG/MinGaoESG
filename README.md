@@ -1,82 +1,74 @@
-# Marina Gao
+# Min Gao
 
-## Sustainability Reporting | ESG Data Controls | Assurance-Ready Reporting
+**Sustainability Reporting | ESG Data Controls | Assurance Readiness**
 
-I translate sustainability disclosure requirements and ESG data into controlled, traceable and assurance-ready reporting processes.
+Oxford, United Kingdom · Mandarin and English
 
-I specialise in the reporting infrastructure behind sustainability disclosures: KPI ownership, evidence traceability, validation controls, exception management, governance and formal sign-off.
+I bring an accounting and finance background, doctoral research in sustainability disclosure, and an independent reporting-controls portfolio to sustainability reporting and ESG data analyst work.
 
-With a PhD background in sustainability disclosure and prior training in accounting and finance, I translate complex reporting requirements and corporate data into controlled, decision-useful and assurance-ready reporting outputs:
+My focus is the reporting infrastructure behind decision-useful KPIs: clear definitions, reporting ownership, data-quality checks, evidence traceability, exception management and documented review.
 
-- KPI ownership and reporting governance
-- Evidence packs and audit trails
-- Automated validation and exception management
-- Period-on-period variance analysis
-- Scope 1, 2 and 3 emissions reporting
-- Reviewer challenge, approval and formal sign-off
-- Reporting-framework interoperability
-- Digital reporting and XBRL
+## Professional background
 
-## Featured portfolio project
+My earlier roles in financial advisory and institutional account management involved financial analysis, investment reporting and bilingual client communication. This experience provides a foundation in interpreting financial information, preparing reporting outputs and communicating findings to different audiences.
+
+I build on that foundation through sustainability disclosure research and independent portfolio work, with a focus on applying finance-style reporting discipline to non-financial information.
+
+## Doctoral research
+
+My doctoral research at Oxford Brookes University examined sustainability disclosure across **approximately 500 corporate reports**, using structured content analysis, Excel-based coding, Power BI visualisation and qualitative analysis.
+
+The research developed transferable capability in:
+
+- Defining disclosure criteria and applying a consistent analytical framework.
+- Organising corporate-report data and converting narrative disclosures into structured analytical outputs.
+- Checking coding consistency and documenting methodological decisions.
+- Interpreting disclosure patterns and communicating findings with traceable supporting evidence.
+
+This is research experience; it is distinct from ownership of a live corporate sustainability reporting process.
+
+## Featured independent portfolio
 
 ### Quarter-End Sustainability Reporting Close Pack
 
-An illustrative quarter-end reporting workflow covering:
+An **independent illustrative project** simulating a quarterly sustainability reporting close across eight environmental KPIs, including Scope 1, Scope 2 location- and market-based emissions, Scope 3 purchased goods and services, energy, water and waste.
 
-- Controlled KPI collection
-- Named data owners and reviewers
-- Source-evidence traceability
-- Automated Python validation
-- Exception identification and escalation
-- Material-movement review
-- Approval and sign-off
-- Management close reporting
-- Version-controlled outputs
+The project demonstrates:
 
-**[Open the live interactive dashboard](https://marinaesg.github.io/quarter-end-sustainability-close-pack/)**
+- **Reporting ownership:** recorded data owners, source systems and approval status.
+- **Evidence traceability:** evidence references and supporting registers.
+- **KPI validation:** Python checks for completeness, duplicate identifiers, numeric validity, percentage ranges, dates and evidence-reference format.
+- **Variance review:** period-on-period movement checks using a defined 20% review threshold.
+- **Exception management:** recorded validation findings for investigation and follow-up.
+- **Review and sign-off:** an illustrative approval workflow and retained reporting outputs.
 
-**[View the complete GitHub repository](https://github.com/MarinaESG/quarter-end-sustainability-close-pack)**
+The project uses illustrative data to demonstrate controls that support assurance readiness. It is not a production reporting system or an externally assured dataset. Evidence-reference checks assess formatting; they do not verify the underlying evidence.
 
-## Technical and reporting toolkit
+**[Explore the interactive dashboard](https://marinaesg.github.io/quarter-end-sustainability-close-pack/)**  
+**[Review the source files and documentation](https://github.com/MarinaESG/quarter-end-sustainability-close-pack)**
 
-Python · Excel · Power BI · GitHub · Atlas.ti
+## Tools and reporting knowledge
 
-IFRS S1/S2 · UK SRS · ESRS · GRI · SASB · GHG Protocol · Scope 3 · Double Materiality · XBRL
+- **Excel:** research-data organisation, coding and analysis.
+- **Power BI:** research visualisation and analytical outputs.
+- **Atlas.ti:** qualitative coding and analysis.
+- **Python:** basic working knowledge, applied in the portfolio's KPI validation workflow.
+- **GitHub:** portfolio documentation and version-controlled project files.
 
-## Research background
+My reporting-framework knowledge and ongoing development cover IFRS S1/S2, UK SRS, ESRS, GRI, SASB and the GHG Protocol. Areas of continuing development include double materiality, reporting-framework interoperability and XBRL/data taxonomy alignment.
 
-My doctoral research examined sustainability and CSR disclosure across approximately 500 corporate reports, using structured content analysis, Excel-based coding, Power BI visualisation and qualitative analysis.
+## Reporting focus
 
-This work developed transferable capability in defining disclosure criteria, managing large reporting datasets, testing consistency, documenting methodology and converting unstructured disclosures into traceable analytical outputs.
+I am interested in UK sustainability reporting and ESG data roles where I can contribute to:
 
-
-## What I bring to a reporting team
-
-- Translate reporting requirements into defined KPIs, boundaries and control requirements
-- Structure evidence packs, ownership matrices and audit trails
-- Perform completeness, validity and period-on-period movement checks
-- Maintain exception logs and support issue resolution
-- Prepare reviewer-ready KPI packs and variance commentary
-- Support governance, challenge, approval and formal sign-off
-- Connect sustainability reporting with finance-style close disciplines
-
-## Target environment
-
-UK listed-company reporting teams, FTSE organisations, professional-services firms and specialist sustainability consultancies.
+- KPI definitions, reporting boundaries and ownership records.
+- Data validation, reconciliation procedures and variance investigation.
+- Evidence packs, audit trails and methodology documentation.
+- Exception tracking and preparation of reviewer-ready reporting outputs.
+- Internal controls over non-financial reporting and assurance readiness.
 
 ## Connect
 
-- LinkedIn:[Marina Gao] www.linkedin.com/in/marina-gao-sustainability-reporting
-- Live portfolio: [Quarter-End Sustainability Reporting Dashboard](https://marinaesg.github.io/quarter-end-sustainability-close-pack/)
-
-
-
-
-
-
-
-
-
-
-- Research profile: [ORCID](<YOUR_ORCID_URL>)
-- Location: Oxford, United Kingdom
+- [Min Gao on LinkedIn](https://www.linkedin.com/in/marina-gao-sustainability-reporting/)
+- [Sustainability reporting dashboard](https://marinaesg.github.io/quarter-end-sustainability-close-pack/)
+- [Portfolio repository](https://github.com/MarinaESG/quarter-end-sustainability-close-pack)
