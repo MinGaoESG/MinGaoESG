@@ -2,11 +2,11 @@
 
 **Can I buy it now?**
 
-No. This is a pre-launch preview. The checkout link will be added after the remaining release checks and seller setup.
+Yes. [Proofdesk 1.2 is listed on Gumroad for £9 once](https://sustainabilitypro.gumroad.com/l/proofdesk), plus applicable checkout taxes. It is an early release; review the compatibility limits before buying.
 
-**What will the download contain?**
+**What does the download contain?**
 
-A self-contained HTML application, a quick-start guide and clearly labelled fictional example files. The exact purchase terms and support scope must be displayed on the final checkout page before launch.
+A self-contained HTML application, a quick-start guide and clearly labelled fictional example files. The package also includes its single-user commercial licence, support information and release notes. The listing provides a 14-day money-back guarantee.
 
 **Does it make money automatically?**
 
@@ -26,7 +26,7 @@ Records remain in browser storage unless you export or share them. External refe
 
 **Will my data survive moving to another computer?**
 
-Use a JSON backup and restore it on the other computer. Do not rely on moving the HTML file alone. Local-file storage behaviour varies by browser; the supported-browser checks are still pending.
+Use a JSON backup and restore it on the other computer. Do not rely on moving the HTML file alone. Browser checks used Codex desktop's in-app browser over local HTTP. Direct local-file operation in Chrome, Edge, Safari and Firefox, mobile use and a full accessibility audit remain unverified. Start with fictional records and test saving and restoring a JSON backup in your browser.
 
 **Can I share an evidence register with a client?**
 
@@ -38,4 +38,8 @@ It is a work organiser and evidence-recording tool. It does not provide an audit
 
 **Why are the source code and full app not in this public folder?**
 
-This is a product documentation and examples folder. The planned customer download will be delivered through the checkout provider. The app is an offline file; it has no DRM or licence-key enforcement, and file delivery does not prevent copying.
+This is a product documentation and examples folder. The customer download is delivered through Gumroad. The app is an offline file; it has no DRM or licence-key enforcement, and file delivery does not prevent copying.
+
+**What support is included?**
+
+Software/download help: sustainabilitypro2026@gmail.com. Use fictional details in support requests. The Gumroad listings include a 14-day money-back guarantee; statutory rights are unaffected. Personal consultancy, immigration advice, guaranteed response times and guaranteed future updates are not included.

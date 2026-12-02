@@ -55,17 +55,17 @@ Proofdesk brings service scoping, proposal drafts, source-linked evidence regist
 
 **[Explore Proofdesk and its example evidence register](products/proofdesk/README.md)**
 
-Status: pre-launch preview. Purchase is not yet available.
+**[Buy Proofdesk — £9 one-off](<https://sustainabilitypro.gumroad.com/l/proofdesk>)** · Early release. Applicable taxes are calculated at checkout.
 
 ## My Settlement Record
 
 **An offline organiser for travel, permission and evidence records.**
 
-Keep records and review notes together, export a backup and prepare a readable report. The planned £5 one-off package includes the ready-built planner and quick-start guidance; the MIT source is available free.
+Keep records and review notes together, export a backup and prepare a readable report. The £5 one-off package includes the ready-built planner and quick-start guidance; the MIT source is available free.
 
 **[Explore My Settlement Record](https://github.com/MinGaoESG/uk-settlement-planner/blob/main/docs/offline-download/README.md)** · **[Free source](https://github.com/MinGaoESG/uk-settlement-planner)**
 
-Status: pre-launch preview. Purchase is not yet available. This independent project does not provide an ILR eligibility decision or individual immigration advice.
+**[Buy My Settlement Record — £5 one-off](<https://sustainabilitypro.gumroad.com/l/my-settlement-record>)** · Early release. Applicable taxes are calculated at checkout. This independent project does not provide an ILR eligibility decision or individual immigration advice.
 
 ## Tools and reporting knowledge
 

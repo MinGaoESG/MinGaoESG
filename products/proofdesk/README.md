@@ -6,7 +6,9 @@
 
 Package a clear service, prepare a proposal, deliver a traceable evidence register and follow the project through to recorded payment.
 
-**Pre-launch preview. Purchase is not yet available.** This page documents the product and provides a fictional example output. The customer download is not distributed through this public repository.
+**[Buy Proofdesk — £9 one-off on Gumroad](https://sustainabilitypro.gumroad.com/l/proofdesk)**
+
+Early release, with a 14-day money-back guarantee. Applicable taxes are calculated at checkout. GitHub hosts the introduction and fictional examples; Gumroad handles the purchase and customer download.
 
 ## Who it is for
 
@@ -38,7 +40,7 @@ All example organisations, people, figures and checks are fictional. They demons
 
 ## How it runs
 
-The planned download is a self-contained HTML app with a quick-start guide. The app itself needs no API key, subscription or remote service to run. Open the file in a browser, set your provider name and keep a regular JSON backup.
+The download is a self-contained HTML app with a quick-start guide. The app itself needs no API key, subscription or remote service to run. Open the file in a browser, set your provider name and keep a regular JSON backup.
 
 Records are stored in that browser, not uploaded to a Proofdesk server. Browser storage and downloaded backups are not encrypted by the app. Moving the HTML file, switching browser or clearing browser data can affect access to saved records.
 
@@ -54,9 +56,13 @@ The £250 pilot fee inside the example offer is a configurable service-pricing a
 
 ## Availability
 
-The purchase link will be added after browser checks, seller setup and a test checkout/file download are complete. Proposed pricing remains under review.
+Proofdesk 1.2 is offered as an early release. The package contains the HTML app, quick-start guide, fictional examples, a single-user commercial licence, support information and release notes. Client deliverables may be shared; redistribution of the application requires permission.
 
-GitHub hosts this product introduction and examples. Payment and customer file delivery are planned through Gumroad.
+Browser checks used Codex desktop's in-app browser over local HTTP. Direct local-file operation in Chrome, Edge, Safari and Firefox, mobile use and a full accessibility audit remain unverified. Start with fictional records and test saving and restoring a JSON backup in your browser.
+
+Software/download help: sustainabilitypro2026@gmail.com. Use fictional details in support requests. The Gumroad listings include a 14-day money-back guarantee; statutory rights are unaffected. Personal consultancy, immigration advice, guaranteed response times and guaranteed future updates are not included.
+
+See [validation and release status](VALIDATION.md) for completed and pending checks.
 
 ## Creator
 
