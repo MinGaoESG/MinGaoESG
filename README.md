@@ -44,8 +44,8 @@ The project demonstrates:
 
 The project uses illustrative data to demonstrate controls that support assurance readiness. It is not a production reporting system or an externally assured dataset. Evidence-reference checks assess formatting; they do not verify the underlying evidence.
 
-**[Explore the interactive dashboard](https://marinaesg.github.io/quarter-end-sustainability-close-pack/)**  
-**[Review the source files and documentation](https://github.com/MarinaESG/quarter-end-sustainability-close-pack)**
+**[Explore the interactive dashboard](https://mingaoesg.github.io/quarter-end-sustainability-close-pack/)**  
+**[Review the source files and documentation](https://github.com/MinGaoESG/quarter-end-sustainability-close-pack)**
 
 ## Proofdesk
 
@@ -63,7 +63,7 @@ Status: pre-launch preview. Purchase is not yet available.
 
 Keep records and review notes together, export a backup and prepare a readable report. The planned £5 one-off package includes the ready-built planner and quick-start guidance; the MIT source is available free.
 
-**[Explore My Settlement Record](https://github.com/MarinaESG/uk-settlement-planner/blob/main/docs/offline-download/README.md)** · **[Free source](https://github.com/MarinaESG/uk-settlement-planner)**
+**[Explore My Settlement Record](https://github.com/MinGaoESG/uk-settlement-planner/blob/main/docs/offline-download/README.md)** · **[Free source](https://github.com/MinGaoESG/uk-settlement-planner)**
 
 Status: pre-launch preview. Purchase is not yet available. This independent project does not provide an ILR eligibility decision or individual immigration advice.
 
@@ -90,6 +90,6 @@ I am interested in UK sustainability reporting and ESG data roles where I can co
 ## Connect
 
 - [Min Gao on LinkedIn](https://www.linkedin.com/in/marina-gao-sustainability-reporting/)
-- [Sustainability reporting dashboard](https://marinaesg.github.io/quarter-end-sustainability-close-pack/)
-- [Portfolio repository](https://github.com/MarinaESG/quarter-end-sustainability-close-pack)
+- [Sustainability reporting dashboard](https://mingaoesg.github.io/quarter-end-sustainability-close-pack/)
+- [Portfolio repository](https://github.com/MinGaoESG/quarter-end-sustainability-close-pack)
 

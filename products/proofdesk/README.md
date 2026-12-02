@@ -60,4 +60,4 @@ GitHub hosts this product introduction and examples. Payment and customer file d
 
 ## Creator
 
-An independent project by [Min Gao](https://github.com/MarinaESG), with a focus on evidence traceability, named owners and clear separation of assumptions from recorded results.
+An independent project by [Min Gao](https://github.com/MinGaoESG), with a focus on evidence traceability, named owners and clear separation of assumptions from recorded results.
