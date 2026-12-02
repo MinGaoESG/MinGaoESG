@@ -47,6 +47,26 @@ The project uses illustrative data to demonstrate controls that support assuranc
 **[Explore the interactive dashboard](https://marinaesg.github.io/quarter-end-sustainability-close-pack/)**  
 **[Review the source files and documentation](https://github.com/MarinaESG/quarter-end-sustainability-close-pack)**
 
+## Proofdesk
+
+**A local toolkit for independent reporting and research work.**
+
+Proofdesk brings service scoping, proposal drafts, source-linked evidence registers and project payment tracking into one browser workspace. It is an independent software project; its sample clients and figures are fictional.
+
+**[Explore Proofdesk and its example evidence register](products/proofdesk/README.md)**
+
+Status: pre-launch preview. Purchase is not yet available.
+
+## My Settlement Record
+
+**An offline organiser for travel, permission and evidence records.**
+
+Keep records and review notes together, export a backup and prepare a readable report. The planned £5 one-off package includes the ready-built planner and quick-start guidance; the MIT source is available free.
+
+**[Explore My Settlement Record](https://github.com/MarinaESG/uk-settlement-planner/blob/main/docs/offline-download/README.md)** · **[Free source](https://github.com/MarinaESG/uk-settlement-planner)**
+
+Status: pre-launch preview. Purchase is not yet available. This independent project does not provide an ILR eligibility decision or individual immigration advice.
+
 ## Tools and reporting knowledge
 
 - **Excel:** research-data organisation, coding and analysis.
@@ -72,3 +92,4 @@ I am interested in UK sustainability reporting and ESG data roles where I can co
 - [Min Gao on LinkedIn](https://www.linkedin.com/in/marina-gao-sustainability-reporting/)
 - [Sustainability reporting dashboard](https://marinaesg.github.io/quarter-end-sustainability-close-pack/)
 - [Portfolio repository](https://github.com/MarinaESG/quarter-end-sustainability-close-pack)
+

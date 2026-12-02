@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+<title id="title">Proofdesk — organise independent reporting and research work</title>
+<desc id="desc">Workflow illustration showing a scoped offer, proposal, evidence register and payment record. This is an illustration, not an application screenshot.</desc>
+<rect width="1280" height="640" fill="#173f33"/>
+<circle cx="1190" cy="60" r="220" fill="#235a47"/>
+<circle cx="1140" cy="640" r="220" fill="#235a47"/>
+<text x="70" y="95" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#ddecaa">proofdesk.</text>
+<text x="70" y="190" font-family="Georgia,serif" font-size="54" fill="#ffffff">From a clear offer</text>
+<text x="70" y="255" font-family="Georgia,serif" font-size="54" fill="#ffffff">to work you can trace.</text>
+<text x="73" y="310" font-family="Arial,sans-serif" font-size="22" fill="#cfdfd3">A local workspace for independent reporting and research.</text>
+<g font-family="Arial,sans-serif">
+<rect x="70" y="370" width="260" height="145" rx="15" fill="#f6f8f6"/>
+<text x="94" y="413" font-size="22" font-weight="700" fill="#173f33">Scope the offer</text>
+<text x="94" y="450" font-size="18" fill="#52665b">Outcome · time · fee</text>
+<text x="94" y="479" font-size="18" fill="#52665b">Clear exclusions</text>
+<rect x="350" y="370" width="260" height="145" rx="15" fill="#f6f8f6"/>
+<text x="374" y="413" font-size="22" font-weight="700" fill="#173f33">Agree the project</text>
+<text x="374" y="450" font-size="18" fill="#52665b">Brief · proposal · owner</text>
+<text x="374" y="479" font-size="18" fill="#52665b">One useful next step</text>
+<rect x="630" y="370" width="260" height="145" rx="15" fill="#f6f8f6"/>
+<text x="654" y="413" font-size="22" font-weight="700" fill="#173f33">Keep the evidence</text>
+<text x="654" y="450" font-size="18" fill="#52665b">Sources · checks · gaps</text>
+<text x="654" y="479" font-size="18" fill="#52665b">Recorded review</text>
+<rect x="910" y="370" width="300" height="145" rx="15" fill="#ddecaa"/>
+<text x="934" y="413" font-size="22" font-weight="700" fill="#173f33">Follow the payment</text>
+<text x="934" y="450" font-size="18" fill="#415b36">Agreed total · due date</text>
+<text x="934" y="479" font-size="18" fill="#415b36">Receipts kept separate</text>
+<text x="73" y="580" font-size="16" fill="#c4d7c9">Pre-launch preview · Workflow illustration, not an application screenshot</text>
+</g></svg>
